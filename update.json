@@ -1,10 +1,10 @@
 {
-  "version": "2.29",
-  "patchUrl": "https://danian90.github.io/PuntoVentaIndigo-releases/vencom_patch_2.28_to_2.29.exe",
-  "fullUrl": "https://github.com/danian90/PuntoVentaIndigo-releases/releases/download/v2.29/Vencom.2.29.Setup.exe",
-  "checksum": "1a844012daedf2b4b23cc39c45954136",
-  "checksumSha256": "3f79b246bed8d3cd4b686a9e86b31bb33bf313920af4d2c2272eeb45375c6a06",
-  "requireSignature": false,
-  "changelog": "Cambio de Precio centralizado por producto y almacén; historial de costo/venta de solo lectura y retiro de las acciones por almacén.",
-  "mandatory": false
+    "version":  "2.30",
+    "patchUrl":  "https://danian90.github.io/PuntoVentaIndigo-releases/vencom_patch_2.29_to_2.30.exe",
+    "fullUrl":  "https://github.com/danian90/PuntoVentaIndigo-releases/releases/download/v2.30/Vencom.2.30.Setup.exe",
+    "checksum":  "8722997c7037f65840a9050b01b7968c",
+    "checksumSha256":  "692dddc98965e5a57d7b65762aa128448fe4af9c0b8de9b8688a57bca598b8a1",
+    "requireSignature":  false,
+    "changelog":  "Interruptor en Configuración para mostrar los importes del IPV y del cierre del día sin decimales (265 en vez de 265,00), con efecto inmediato al guardar.",
+    "mandatory":  false
 }
