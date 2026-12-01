@@ -1,10 +1,10 @@
 {
-    "version":  "2.30",
-    "patchUrl":  "https://danian90.github.io/PuntoVentaIndigo-releases/vencom_patch_2.29_to_2.30.exe",
-    "fullUrl":  "https://github.com/danian90/PuntoVentaIndigo-releases/releases/download/v2.30/Vencom.2.30.Setup.exe",
-    "checksum":  "8722997c7037f65840a9050b01b7968c",
-    "checksumSha256":  "692dddc98965e5a57d7b65762aa128448fe4af9c0b8de9b8688a57bca598b8a1",
+    "version":  "2.31",
+    "patchUrl":  "https://github.com/danian90/PuntoVentaIndigo-releases/releases/download/v2.31/vencom_patch_2.30_to_2.31.exe",
+    "fullUrl":  "https://github.com/danian90/PuntoVentaIndigo-releases/releases/download/v2.31/Vencom.2.31.Setup.exe",
+    "checksum":  "e51eba21d201c612329cadbfb7268940",
+    "checksumSha256":  "1c66b91b91ae3f4bca75204990fbd030fffe9254d5e4b7d73f34e992f2e219a7",
     "requireSignature":  false,
-    "changelog":  "Interruptor en Configuración para mostrar los importes del IPV y del cierre del día sin decimales (265 en vez de 265,00), con efecto inmediato al guardar.",
+    "changelog":  "Fix corregido de cierre global con monto 0",
     "mandatory":  false
 }
