@@ -1,10 +1,10 @@
 {
-    "version":  "2.31",
-    "patchUrl":  "https://github.com/danian90/PuntoVentaIndigo-releases/releases/download/v2.31/vencom_patch_2.30_to_2.31.exe",
-    "fullUrl":  "https://github.com/danian90/PuntoVentaIndigo-releases/releases/download/v2.31/Vencom.2.31.Setup.exe",
-    "checksum":  "e51eba21d201c612329cadbfb7268940",
-    "checksumSha256":  "1c66b91b91ae3f4bca75204990fbd030fffe9254d5e4b7d73f34e992f2e219a7",
+    "version":  "2.32",
+    "patchUrl":  "https://danian90.github.io/PuntoVentaIndigo-releases/vencom_patch_2.31_to_2.32.exe",
+    "fullUrl":  "https://github.com/danian90/PuntoVentaIndigo-releases/releases/download/v2.32/Vencom.2.32.Setup.exe",
+    "checksum":  "7af24db603cdd52cfae14fa27487a857",
+    "checksumSha256":  "d9326e4850fecc4d56d6c0cd65058b6cb192fd92fe9b8469dac99244f1b3667b",
     "requireSignature":  false,
-    "changelog":  "Fix corregido de cierre global con monto 0",
+    "changelog":  "Corrige el stock al borrar operaciones (modo IPV), el Reporte Cierre Día (incluye el cierre GLOBAL) y los montos de inventario y reportes con tasa de cambio. Permite cerrar con montos 0.",
     "mandatory":  false
 }
